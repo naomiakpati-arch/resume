@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<!-- saved from url=(0033)file:///C:/Users/Naomi/Index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naomi Akpati | Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            background: linear-gradient(180deg, #f5f3ee 0%, #f0ece5 100%);
+        }
+        .portfolio-shell {
+            font-family: 'Helvetica Neue', Arial, Helvetica, sans-serif;
+            color: #111111;
+            max-width: 1160px;
+            margin: 0 auto;
+            padding: 52px 22px 72px;
+            line-height: 1.6;
+        }
+        .work-card {
+            background: #ffffff;
+            border: 1px solid #eceae4;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 12px 30px rgba(17, 17, 17, 0.06);
+            transition: transform 180ms ease, box-shadow 180ms ease;
+        }
+        .work-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 32px rgba(17, 17, 17, 0.1);
+        }
+        .work-image {
+            width: 100%;
+            aspect-ratio: 3/4;
+            overflow: hidden;
+            background: #f1f1f1;
+        }
+        .work-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            filter: saturate(0.95) contrast(1.03) brightness(0.98);
+        }
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 0 22px 0;
+            margin-bottom: 18px;
+            border-bottom: 1px solid rgba(17, 17, 17, 0.12);
+        }
+        .nav-brand {
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 700;
+            color: #111;
+        }
+        .nav-links {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            font-size: 11px;
+            letter-spacing: 1.7px;
+            text-transform: uppercase;
+            font-weight: 600;
+            color: #333;
+        }
+        .nav-links a {
+            color: #333;
+            text-decoration: none;
+        }
+        .cta {
+            display: inline-block;
+            margin-top: 18px;
+            padding: 12px 18px;
+            background: #111;
+            color: #f7f1ea;
+            border-radius: 999px;
+            text-decoration: none;
+            font-size: 11px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            font-weight: 700;
+            transition: opacity 180ms ease, transform 180ms ease;
+        }
+        .cta:hover {
+            opacity: 0.9;
+            transform: translateY(-1px);
+        }
+        .footer {
+            margin-top: 52px;
+            padding-top: 18px;
+            border-top: 1px solid rgba(17,17,17,0.12);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: #555;
+        }
+        .work-card-copy {
+            padding: 22px 18px 18px;
+        }
+        .tag-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 14px;
+        }
+        .tag-pills span {
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+            padding: 6px 10px;
+            border-radius: 999px;
+            line-height: 1;
+        }
+        .tag-pills span:nth-child(1) {
+            background: #101010;
+            color: #f7f1ea;
+        }
+        .tag-pills span:nth-child(2) {
+            background: #dfe8d8;
+            color: #1f392a;
+        }
+        .tag-pills span:nth-child(3) {
+            background: #f4e2d7;
+            color: #4a2d20;
+        }
+        .tag-pills span:nth-child(4) {
+            background: #dfeaf6;
+            color: #1e3550;
+        }
+        .about-panel {
+            background: linear-gradient(135deg, #f7f4ee 0%, #eef1eb 52%, #f5efe7 100%);
+            padding: 48px 36px;
+            border-radius: 12px;
+            border-left: 5px solid #111111;
+            box-shadow: inset 0 0 0 1px rgba(17,17,17,0.02);
+        }
+        .portfolio-shell h2 {
+            font-size: clamp(2.2rem, 5vw, 3.2rem);
+            letter-spacing: 0.04em;
+            color: #111111;
+            text-transform: uppercase;
+            font-weight: 800;
+        }
+        .portfolio-shell p,
+        .portfolio-shell h4,
+        .portfolio-shell h3,
+        .portfolio-shell h1 {
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
+        }
+        @media (max-width: 700px) {
+            .portfolio-shell {
+                padding-left: 16px;
+                padding-right: 16px;
+            }
+            header {
+                margin-bottom: 52px !important;
+                padding-bottom: 28px !important;
+            }
+            .work-card-copy {
+                padding: 18px 14px 16px !important;
+            }
+            .about-panel {
+                padding: 34px 22px !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="portfolio-shell">
+        <nav class="nav" aria-label="Main navigation">
+            <div class="nav-brand">Naomi Akpati</div>
+            <div class="nav-links">
+                <a href="file:///C:/Users/Naomi/Index.html#work">Work</a>
+                <a href="file:///C:/Users/Naomi/Index.html#about">About</a>
+                <a href="mailto:Naomiakpati@gmail.com">Email</a>
+            </div>
+        </nav>
+        <header style="margin-bottom: 80px; padding-bottom: 40px; border-bottom: 1px solid #e0e0e0;">
+            <h1 style="font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 3px; margin: 0 0 40px 0; color: #000;">
+                Naomi Akpati — Portfolio
+            </h1>
+            <div style="max-width: 850px;">
+                <h2 style="font-size: 38px; line-height: 1.2; font-weight: 700; color: #111; margin: 0 0 24px 0; text-transform: uppercase; letter-spacing: 0.5px;">
+                    Editorial Layout &amp; Print Production
+                </h2>
+                <p style="font-size: 18px; color: #444; margin: 0 0 20px 0; font-weight: 400;">
+                    I am a Graphic Designer specializing in multi-page editorial design, typography grids, and pre-press print preparation. Bridging the gap between digital ideation in <strong style="color: #000; font-weight: 700; border-bottom: 2px solid #000;">Figma</strong> and flawless physical print execution.
+                </p>
+                <div class="tag-pills">
+                    <span style="background: #000; color: #fff;">Figma</span>
+                    <span style="background: #f1efe9; color: #333;">Adobe InDesign</span>
+                    <span style="background: #f1efe9; color: #333;">Pre-Press &amp; Bleeds</span>
+                    <span style="background: #f1efe9; color: #333;">Typography</span>
+                </div>
+                <a class="cta" href="mailto:Naomiakpati@gmail.com">Get In Touch</a>
+            </div>
+        </header>
+
+        <section id="work" style="margin-bottom: 100px;">
+            <h3 style="font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 35px; color: #777;">
+                Featured Publications
+            </h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px;">
+                <div class="work-card">
+                    <div class="work-image">
+                        <img src="./Naomi Akpati _ Portfolio_files/1000006136-origcity-souds_orig.jpg" alt="LUME Magazine">
+                    </div>
+                    <div class="work-card-copy">
+                        <h4 style="margin: 0 0 6px 0; font-size: 18px; font-weight: 700; letter-spacing: -0.3px;">LUME Magazine</h4>
+                        <p style="margin: 0 0 10px 0; font-size: 13px; color: #666;">Independent Design Project (2026)</p>
+                        <p style="margin: 0; font-size: 14px; color: #444; line-height: 1.5;">Multi-page editorial structure mapping out visual layouts, photography pacing, and typography hierarchies built natively in Figma.</p>
+                    </div>
+                </div>
+
+                <div class="work-card">
+                    <div class="work-image">
+                        <img src="./Naomi Akpati _ Portfolio_files/1000027230_orig.jpg" alt="Issue 20 Magazine">
+                    </div>
+                    <div class="work-card-copy">
+                        <h4 style="margin: 0 0 6px 0; font-size: 18px; font-weight: 700; letter-spacing: -0.3px;">Issue 20 Layout Study</h4>
+                        <p style="margin: 0 0 10px 0; font-size: 13px; color: #666;">Publication Design</p>
+                        <p style="margin: 0; font-size: 14px; color: #444; line-height: 1.5;">An exploration into organic composition, copy wraps, and high-fidelity print file calibration.</p>
+                    </div>
+                </div>
+
+                <div class="work-card">
+                    <div class="work-image">
+                        <img src="./Naomi Akpati _ Portfolio_files/1000027232_orig.jpg" alt="Editorial Magazine">
+                    </div>
+                    <div class="work-card-copy">
+                        <h4 style="margin: 0 0 6px 0; font-size: 18px; font-weight: 700; letter-spacing: -0.3px;">Editorial Portraiture Book</h4>
+                        <p style="margin: 0 0 10px 0; font-size: 13px; color: #666;">Visual Sequencing</p>
+                        <p style="margin: 0; font-size: 14px; color: #444; line-height: 1.5;">Meticulous photo alignment across complex column systems, focusing heavily on whitespace and image breathing room.</p>
+                    </div>
+                </div>
+
+                <div class="work-card">
+                    <div class="work-image">
+                        <img src="./Naomi Akpati _ Portfolio_files/1000006133red.jpg" alt="Spring Magazine Red">
+                    </div>
+                    <div class="work-card-copy">
+                        <h4 style="margin: 0 0 6px 0; font-size: 18px; font-weight: 700; letter-spacing: -0.3px;">Spring Magazine — Vol 1</h4>
+                        <p style="margin: 0 0 10px 0; font-size: 13px; color: #666;">Pre-Press &amp; Color Proofing</p>
+                        <p style="margin: 0; font-size: 14px; color: #444; line-height: 1.5;">High-contrast layout production engineered entirely around exact bleed lines, margins, and CMYK color profile matching.</p>
+                    </div>
+                </div>
+
+                <div class="work-card">
+                    <div class="work-image">
+                        <img src="./Naomi Akpati _ Portfolio_files/1000006132greens-mag_orig.jpg" alt="Spring Magazine Green">
+                    </div>
+                    <div class="work-card-copy">
+                        <h4 style="margin: 0 0 6px 0; font-size: 18px; font-weight: 700; letter-spacing: -0.3px;">Spring Magazine — Vol 2</h4>
+                        <p style="margin: 0 0 10px 0; font-size: 13px; color: #666;">Concept Art Layout</p>
+                        <p style="margin: 0; font-size: 14px; color: #444; line-height: 1.5;">Illustrative cover asset packaging demonstrating strong mastery over graphical boundaries and visual asset placement.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-panel">
+            <div>
+                <h3 style="font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; margin: 0 0 15px 0; color: #777;">
+                    About Me
+                </h3>
+                <p style="font-size: 16px; line-height: 1.7; color: #333; margin: 0 0 20px 0;">
+                    I'm Naomi Akpati, a creative design student at UT Dallas passionate about layout consistency, physical asset production, and deep visual storytelling. Working as a Print Specialist at Office Depot has uniquely trained my eye to anticipate manufacturing variances, control bleed zones, and safely handle pre-press production details at scale.
+                </p>
+                <p style="font-size: 15px; font-weight: 600; margin: 0; color: #000;">
+                    Connect: Naomiakpati@gmail.com | Red Oak, TX
+                </p>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <span>Naomi Akpati</span>
+            <span>Editorial Design • Print Production</span>
+        </footer>
+    </div>
+
+
+</body></html>
